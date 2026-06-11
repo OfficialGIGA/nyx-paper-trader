@@ -1,0 +1,19 @@
+# Databases — never commit trade data
+*.db
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Secrets
+.env
+*.key
+
+# OS
+.DS_Store
